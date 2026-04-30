@@ -54,8 +54,26 @@ const pizzaData = [
   soldOut: false
  },
 ];
+
+function App() {
+    return (
+      <div>
+        <h1>Hello React</h1>
+        <Pizza />
+        <Pizza />
+        <Pizza />
+      </div>   
+    );
+}
+
 function Pizza() {
-  return <h2>Pizza</h2>;
+  return (
+  <div>
+  <img src="pizzas/spinaci.jpg" alt="Pizza spinaci" />  
+  <h2>Pizza Spinaci</h2>
+  <p>Tomato, mozarella, spinach, and ricotta cheese</p>;
+  </div>
+  );
 }
 
 // React v18
@@ -67,5 +85,6 @@ root.render(
     <Pizza />
   </React.StrictMode>
 );
+
 // React before 18
 // React.render(<App />, document.getElementById("root"));
